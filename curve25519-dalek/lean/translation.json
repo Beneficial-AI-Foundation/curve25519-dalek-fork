@@ -1592,8 +1592,8 @@
       "is_local": true,
       "source": {
         "file": "curve25519-dalek/src/backend/serial/u64/field.rs",
-        "begin_line": 583,
-        "end_line": 585
+        "begin_line": 582,
+        "end_line": 584
       },
       "is_opaque": false,
       "can_fail": true,
@@ -1609,8 +1609,8 @@
       "is_local": true,
       "source": {
         "file": "curve25519-dalek/src/backend/serial/u64/field.rs",
-        "begin_line": 580,
-        "end_line": 673
+        "begin_line": 579,
+        "end_line": 672
       },
       "is_opaque": false,
       "can_fail": true,
@@ -2642,7 +2642,7 @@
       "source": {
         "file": "curve25519-dalek/src/backend/serial/u64/field.rs",
         "begin_line": 559,
-        "end_line": 568
+        "end_line": 567
       },
       "is_opaque": false,
       "can_fail": true,
@@ -34517,8 +34517,8 @@
       "is_local": true,
       "source": {
         "file": "curve25519-dalek/src/backend/serial/u64/field.rs",
-        "begin_line": 631,
-        "end_line": 631
+        "begin_line": 630,
+        "end_line": 630
       },
       "can_fail": true
     },

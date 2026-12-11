@@ -2358,7 +2358,7 @@ def
 }
 
 /-- [curve25519_dalek::backend::serial::u64::field::square_limbs::LOW_51_BIT_MASK]
-    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 631:4-631:50 -/
+    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 630:4-630:50 -/
 @[global_simps, irreducible]
 def backend.serial.u64.field.square_limbs.LOW_51_BIT_MASK
   : Result Std.U64 := do
@@ -2366,7 +2366,7 @@ def backend.serial.u64.field.square_limbs.LOW_51_BIT_MASK
   i - 1#u64
 
 /-- [curve25519_dalek::backend::serial::u64::field::square_limbs::m]:
-    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 583:4-585:5 -/
+    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 582:4-584:5 -/
 def backend.serial.u64.field.square_limbs.m
   (x : Std.U64) (y : Std.U64) : Result Std.U128 := do
   let i ← lift (UScalar.cast .U128 x)
@@ -2374,7 +2374,7 @@ def backend.serial.u64.field.square_limbs.m
   i * i1
 
 /-- [curve25519_dalek::backend::serial::u64::field::square_limbs]:
-    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 580:0-673:1 -/
+    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 579:0-672:1 -/
 def backend.serial.u64.field.square_limbs
   (a : Array Std.U64 5#usize) : Result (Array Std.U64 5#usize) := do
   let i ← Array.index_usize a 3#usize
@@ -4732,7 +4732,7 @@ def backend.serial.u64.field.FieldElement51.square2_loop
     (iter, back)
 
 /-- [curve25519_dalek::backend::serial::u64::field::{curve25519_dalek::backend::serial::u64::field::FieldElement51}::square2]:
-    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 559:4-568:5
+    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 559:4-567:5
     Visibility: public -/
 def backend.serial.u64.field.FieldElement51.square2
   (self : backend.serial.u64.field.FieldElement51) :
