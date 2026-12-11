@@ -47,7 +47,7 @@ pub(crate) const EDWARDS_D2: FieldElement2625 = FieldElement2625::from_limbs([
     45281625, 27714825, 36363642, 13898781, 229458, 15978800, 54557047, 27058993, 29715967, 9444199,
 ]);
 
-/// One minus edwards `d` value squared, equal to `(1 - (-121665/121666) mod p) pow 2`
+/// `(1 - d^2) mod p`, where `d` is the Edwards curve parameter.
 pub(crate) const ONE_MINUS_EDWARDS_D_SQUARED: FieldElement2625 = FieldElement2625::from_limbs([
     6275446, 16937061, 44170319, 29780721, 11667076, 7397348, 39186143, 1766194, 42675006, 672202,
 ]);

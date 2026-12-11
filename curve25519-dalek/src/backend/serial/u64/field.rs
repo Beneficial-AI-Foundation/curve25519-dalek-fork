@@ -555,15 +555,14 @@ impl FieldElement51 {
     /// Each limb in `self` MUST be < 2^54
     ///
     /// # Postcondition
-    /// Each limb of the output is < 2^(51 + epsilon) where epsilon = 1e-11
+    /// Each output limb is less than `2^53`.
     pub fn square2(&self) -> FieldElement51 {
         let mut square = square_limbs(self.0);
         for limb in &mut square {
             *limb *= 2;
         }
 
-        // square_limbs returns limbs less than 2^(51 + epsilon). Multiplying by 2 gives
-        // us our postcondition
+        // Each limb from square_limbs is less than 2^52, so doubling it gives a limb below 2^53.
         FieldElement51(square)
     }
 }
