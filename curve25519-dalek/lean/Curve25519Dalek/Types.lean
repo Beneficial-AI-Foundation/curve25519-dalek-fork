@@ -126,41 +126,11 @@ structure zeroize.DefaultIsZeroes (Self : Type _) where
   coremarkerCopyInst : core.marker.Copy Self
   coredefaultDefaultInst : core.default.Default Self
 
-/-- [curve25519_dalek::backend::serial::u64::field::FieldElement51]
-    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 52:0-52:47
-    Visibility: public -/
-@[reducible]
-def backend.serial.u64.field.FieldElement51 := Array Std.U64 5#usize
-
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::64bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
-    Visibility: public -/
-structure backend.serial.curve_models.ProjectivePoint.«64bit-tables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::64bit-notables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
-    Visibility: public -/
-structure backend.serial.curve_models.ProjectivePoint.«64bit-notables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-
 /-- [curve25519_dalek::backend::serial::u32::field::FieldElement2625]
     Source: 'curve25519-dalek/src/backend/serial/u32/field.rs', lines 54:0-54:50
     Visibility: public -/
 @[reducible]
 def backend.serial.u32.field.FieldElement2625 := Array Std.U32 10#usize
-
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::32bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
-    Visibility: public -/
-structure backend.serial.curve_models.ProjectivePoint.«32bit-tables» where
-  X : backend.serial.u32.field.FieldElement2625
-  Y : backend.serial.u32.field.FieldElement2625
-  Z : backend.serial.u32.field.FieldElement2625
 
 /-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::32bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
@@ -170,32 +140,35 @@ structure backend.serial.curve_models.ProjectivePoint.«32bit-notables» where
   Y : backend.serial.u32.field.FieldElement2625
   Z : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::64bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::32bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
     Visibility: public -/
-structure backend.serial.curve_models.CompletedPoint.«64bit-tables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::64bit-notables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
-    Visibility: public -/
-structure backend.serial.curve_models.CompletedPoint.«64bit-notables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::32bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
-    Visibility: public -/
-structure backend.serial.curve_models.CompletedPoint.«32bit-tables» where
+structure backend.serial.curve_models.ProjectivePoint.«32bit-tables» where
   X : backend.serial.u32.field.FieldElement2625
   Y : backend.serial.u32.field.FieldElement2625
   Z : backend.serial.u32.field.FieldElement2625
-  T : backend.serial.u32.field.FieldElement2625
+
+/-- [curve25519_dalek::backend::serial::u64::field::FieldElement51]
+    Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 52:0-52:47
+    Visibility: public -/
+@[reducible]
+def backend.serial.u64.field.FieldElement51 := Array Std.U64 5#usize
+
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::64bit-notables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
+    Visibility: public -/
+structure backend.serial.curve_models.ProjectivePoint.«64bit-notables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectivePoint::64bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 154:0-158:1
+    Visibility: public -/
+structure backend.serial.curve_models.ProjectivePoint.«64bit-tables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
 
 /-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::32bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
@@ -206,29 +179,32 @@ structure backend.serial.curve_models.CompletedPoint.«32bit-notables» where
   Z : backend.serial.u32.field.FieldElement2625
   T : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::64bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
+/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::32bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
     Visibility: public -/
-structure backend.serial.curve_models.AffineNielsPoint.«64bit-tables» where
-  y_plus_x : backend.serial.u64.field.FieldElement51
-  y_minus_x : backend.serial.u64.field.FieldElement51
-  xy2d : backend.serial.u64.field.FieldElement51
+structure backend.serial.curve_models.CompletedPoint.«32bit-tables» where
+  X : backend.serial.u32.field.FieldElement2625
+  Y : backend.serial.u32.field.FieldElement2625
+  Z : backend.serial.u32.field.FieldElement2625
+  T : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::64bit-notables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
+/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::64bit-notables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
     Visibility: public -/
-structure backend.serial.curve_models.AffineNielsPoint.«64bit-notables» where
-  y_plus_x : backend.serial.u64.field.FieldElement51
-  y_minus_x : backend.serial.u64.field.FieldElement51
-  xy2d : backend.serial.u64.field.FieldElement51
+structure backend.serial.curve_models.CompletedPoint.«64bit-notables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T : backend.serial.u64.field.FieldElement51
 
-/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::32bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
+/-- [curve25519_dalek::backend::serial::curve_models::CompletedPoint::64bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 169:0-174:1
     Visibility: public -/
-structure backend.serial.curve_models.AffineNielsPoint.«32bit-tables» where
-  y_plus_x : backend.serial.u32.field.FieldElement2625
-  y_minus_x : backend.serial.u32.field.FieldElement2625
-  xy2d : backend.serial.u32.field.FieldElement2625
+structure backend.serial.curve_models.CompletedPoint.«64bit-tables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T : backend.serial.u64.field.FieldElement51
 
 /-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::32bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
@@ -238,25 +214,39 @@ structure backend.serial.curve_models.AffineNielsPoint.«32bit-notables» where
   y_minus_x : backend.serial.u32.field.FieldElement2625
   xy2d : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::64bit-tables]
-    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 206:0-211:1
+/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::32bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
     Visibility: public -/
-structure backend.serial.curve_models.ProjectiveNielsPoint.«64bit-tables»
-  where
-  Y_plus_X : backend.serial.u64.field.FieldElement51
-  Y_minus_X : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T2d : backend.serial.u64.field.FieldElement51
+structure backend.serial.curve_models.AffineNielsPoint.«32bit-tables» where
+  y_plus_x : backend.serial.u32.field.FieldElement2625
+  y_minus_x : backend.serial.u32.field.FieldElement2625
+  xy2d : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::64bit-notables]
+/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::64bit-notables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
+    Visibility: public -/
+structure backend.serial.curve_models.AffineNielsPoint.«64bit-notables» where
+  y_plus_x : backend.serial.u64.field.FieldElement51
+  y_minus_x : backend.serial.u64.field.FieldElement51
+  xy2d : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::backend::serial::curve_models::AffineNielsPoint::64bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 184:0-188:1
+    Visibility: public -/
+structure backend.serial.curve_models.AffineNielsPoint.«64bit-tables» where
+  y_plus_x : backend.serial.u64.field.FieldElement51
+  y_minus_x : backend.serial.u64.field.FieldElement51
+  xy2d : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::32bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 206:0-211:1
     Visibility: public -/
-structure backend.serial.curve_models.ProjectiveNielsPoint.«64bit-notables»
+structure backend.serial.curve_models.ProjectiveNielsPoint.«32bit-notables»
   where
-  Y_plus_X : backend.serial.u64.field.FieldElement51
-  Y_minus_X : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T2d : backend.serial.u64.field.FieldElement51
+  Y_plus_X : backend.serial.u32.field.FieldElement2625
+  Y_minus_X : backend.serial.u32.field.FieldElement2625
+  Z : backend.serial.u32.field.FieldElement2625
+  T2d : backend.serial.u32.field.FieldElement2625
 
 /-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::32bit-tables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 206:0-211:1
@@ -268,15 +258,25 @@ structure backend.serial.curve_models.ProjectiveNielsPoint.«32bit-tables»
   Z : backend.serial.u32.field.FieldElement2625
   T2d : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::32bit-notables]
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::64bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 206:0-211:1
     Visibility: public -/
-structure backend.serial.curve_models.ProjectiveNielsPoint.«32bit-notables»
+structure backend.serial.curve_models.ProjectiveNielsPoint.«64bit-notables»
   where
-  Y_plus_X : backend.serial.u32.field.FieldElement2625
-  Y_minus_X : backend.serial.u32.field.FieldElement2625
-  Z : backend.serial.u32.field.FieldElement2625
-  T2d : backend.serial.u32.field.FieldElement2625
+  Y_plus_X : backend.serial.u64.field.FieldElement51
+  Y_minus_X : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T2d : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::backend::serial::curve_models::ProjectiveNielsPoint::64bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/curve_models.rs', lines 206:0-211:1
+    Visibility: public -/
+structure backend.serial.curve_models.ProjectiveNielsPoint.«64bit-tables»
+  where
+  Y_plus_X : backend.serial.u64.field.FieldElement51
+  Y_minus_X : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T2d : backend.serial.u64.field.FieldElement51
 
 /-- Trait declaration: [curve25519_dalek::traits::Identity]
     Source: 'curve25519-dalek/src/traits.rs', lines 26:0-30:1
@@ -296,23 +296,14 @@ def backend.serial.u64.field.SubShared0FieldElement51SharedAFieldElement51FieldE
   backend.serial.u64.field.FieldElement51 ×
   backend.serial.u64.field.FieldElement51
 
-/-- [curve25519_dalek::edwards::EdwardsPoint::64bit-tables]
+/-- [curve25519_dalek::edwards::EdwardsPoint::32bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 432:0-437:1
     Visibility: public -/
-structure edwards.EdwardsPoint.«64bit-tables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::edwards::EdwardsPoint::64bit-notables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 432:0-437:1
-    Visibility: public -/
-structure edwards.EdwardsPoint.«64bit-notables» where
-  X : backend.serial.u64.field.FieldElement51
-  Y : backend.serial.u64.field.FieldElement51
-  Z : backend.serial.u64.field.FieldElement51
-  T : backend.serial.u64.field.FieldElement51
+structure edwards.EdwardsPoint.«32bit-notables» where
+  X : backend.serial.u32.field.FieldElement2625
+  Y : backend.serial.u32.field.FieldElement2625
+  Z : backend.serial.u32.field.FieldElement2625
+  T : backend.serial.u32.field.FieldElement2625
 
 /-- [curve25519_dalek::edwards::EdwardsPoint::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 432:0-437:1
@@ -323,14 +314,23 @@ structure edwards.EdwardsPoint.«32bit-tables» where
   Z : backend.serial.u32.field.FieldElement2625
   T : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::edwards::EdwardsPoint::32bit-notables]
+/-- [curve25519_dalek::edwards::EdwardsPoint::64bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 432:0-437:1
     Visibility: public -/
-structure edwards.EdwardsPoint.«32bit-notables» where
-  X : backend.serial.u32.field.FieldElement2625
-  Y : backend.serial.u32.field.FieldElement2625
-  Z : backend.serial.u32.field.FieldElement2625
-  T : backend.serial.u32.field.FieldElement2625
+structure edwards.EdwardsPoint.«64bit-notables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::edwards::EdwardsPoint::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 432:0-437:1
+    Visibility: public -/
+structure edwards.EdwardsPoint.«64bit-tables» where
+  X : backend.serial.u64.field.FieldElement51
+  Y : backend.serial.u64.field.FieldElement51
+  Z : backend.serial.u64.field.FieldElement51
+  T : backend.serial.u64.field.FieldElement51
 
 /-- [curve25519_dalek::backend::serial::u64::field::{curve25519_dalek::backend::serial::u64::field::FieldElement51}::negate::{closure}]
     Source: 'curve25519-dalek/src/backend/serial/u64/field.rs', lines 343:62-343:90 -/
@@ -369,21 +369,13 @@ structure traits.VartimeMultiscalarMul (Self : Type _) (Self_Point : Type _)
 @[reducible]
 def window.NafLookupTable8 (T : Type _) := Array T 64#usize
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-tables]
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::32bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 29:0-31:1
     Visibility: public -/
-structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-tables»
+structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«32bit-notables»
   where
   static_lookup_tables : alloc.vec.Vec (window.NafLookupTable8
-    backend.serial.curve_models.AffineNielsPoint.«64bit-tables»)
-
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-notables]
-    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 29:0-31:1
-    Visibility: public -/
-structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-notables»
-  where
-  static_lookup_tables : alloc.vec.Vec (window.NafLookupTable8
-    backend.serial.curve_models.AffineNielsPoint.«64bit-notables»)
+    backend.serial.curve_models.AffineNielsPoint.«32bit-notables»)
 
 /-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::32bit-tables]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 29:0-31:1
@@ -393,13 +385,21 @@ structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.
   static_lookup_tables : alloc.vec.Vec (window.NafLookupTable8
     backend.serial.curve_models.AffineNielsPoint.«32bit-tables»)
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::32bit-notables]
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-notables]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 29:0-31:1
     Visibility: public -/
-structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«32bit-notables»
+structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-notables»
   where
   static_lookup_tables : alloc.vec.Vec (window.NafLookupTable8
-    backend.serial.curve_models.AffineNielsPoint.«32bit-notables»)
+    backend.serial.curve_models.AffineNielsPoint.«64bit-notables»)
+
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-tables]
+    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 29:0-31:1
+    Visibility: public -/
+structure backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-tables»
+  where
+  static_lookup_tables : alloc.vec.Vec (window.NafLookupTable8
+    backend.serial.curve_models.AffineNielsPoint.«64bit-tables»)
 
 /-- Trait declaration: [curve25519_dalek::traits::VartimePrecomputedMultiscalarMul]
     Source: 'curve25519-dalek/src/traits.rs', lines 291:0-414:1
@@ -432,19 +432,10 @@ structure traits.VartimePrecomputedMultiscalarMul (Self : Type _) (Self_Point :
 @[reducible]
 def window.NafLookupTable5 (T : Type _) := Array T 8#usize
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-tables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-tables}::optional_mixed_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::32bit-notables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::32bit-notables}::optional_mixed_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 82:28-82:81 -/
 @[reducible]
-def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus64bit-tablesEdwardsPoint64bit-tables».optional_mixed_multiscalar_mul.closure
-  (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
-  (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
-  Type _) (Clause4_IntoIter : Type _) :=
-Unit
-
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-notables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-notables}::optional_mixed_multiscalar_mul::{closure}]
-    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 82:28-82:81 -/
-@[reducible]
-def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus64bit-notablesEdwardsPoint64bit-notables».optional_mixed_multiscalar_mul.closure
+def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus32bit-notablesEdwardsPoint32bit-notables».optional_mixed_multiscalar_mul.closure
   (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
   (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
   Type _) (Clause4_IntoIter : Type _) :=
@@ -459,10 +450,19 @@ def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalar
   Type _) (Clause4_IntoIter : Type _) :=
 Unit
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::32bit-notables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::32bit-notables}::optional_mixed_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-notables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-notables}::optional_mixed_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 82:28-82:81 -/
 @[reducible]
-def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus32bit-notablesEdwardsPoint32bit-notables».optional_mixed_multiscalar_mul.closure
+def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus64bit-notablesEdwardsPoint64bit-notables».optional_mixed_multiscalar_mul.closure
+  (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
+  (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
+  Type _) (Clause4_IntoIter : Type _) :=
+Unit
+
+/-- [curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-tables> for curve25519_dalek::backend::serial::scalar_mul::precomputed_straus::VartimePrecomputedStraus::64bit-tables}::optional_mixed_multiscalar_mul::{closure}]
+    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/precomputed_straus.rs', lines 82:28-82:81 -/
+@[reducible]
+def backend.serial.scalar_mul.precomputed_straus.«VartimePrecomputedMultiscalarMulVartimePrecomputedStraus64bit-tablesEdwardsPoint64bit-tables».optional_mixed_multiscalar_mul.closure
   (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
   (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
   Type _) (Clause4_IntoIter : Type _) :=
@@ -494,18 +494,10 @@ structure traits.MultiscalarMul (Self : Type _) (Self_Point : Type _) where
 @[reducible]
 def window.LookupTable (T : Type _) := Array T 8#usize
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-tables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::32bit-notables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/straus.rs', lines 180:28-180:81 -/
 @[reducible]
-def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint64bit-tables».optional_multiscalar_mul.closure
-  (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
-  (Clause2_IntoIter : Type _) :=
-Unit
-
-/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-notables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
-    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/straus.rs', lines 180:28-180:81 -/
-@[reducible]
-def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint64bit-notables».optional_multiscalar_mul.closure
+def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint32bit-notables».optional_multiscalar_mul.closure
   (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
   (Clause2_IntoIter : Type _) :=
 Unit
@@ -518,10 +510,18 @@ def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint32
   (Clause2_IntoIter : Type _) :=
 Unit
 
-/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::32bit-notables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-notables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/backend/serial/scalar_mul/straus.rs', lines 180:28-180:81 -/
 @[reducible]
-def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint32bit-notables».optional_multiscalar_mul.closure
+def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint64bit-notables».optional_multiscalar_mul.closure
+  (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
+  (Clause2_IntoIter : Type _) :=
+Unit
+
+/-- [curve25519_dalek::backend::serial::scalar_mul::straus::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::edwards::EdwardsPoint::64bit-tables> for curve25519_dalek::backend::serial::scalar_mul::straus::Straus}::optional_multiscalar_mul::{closure}]
+    Source: 'curve25519-dalek/src/backend/serial/scalar_mul/straus.rs', lines 180:28-180:81 -/
+@[reducible]
+def backend.serial.scalar_mul.straus.«VartimeMultiscalarMulStrausEdwardsPoint64bit-tables».optional_multiscalar_mul.closure
   (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
   (Clause2_IntoIter : Type _) :=
 Unit
@@ -566,23 +566,14 @@ def edwards.EdwardsBasepointTable.«64bit-tables» :=
 inductive backend.BackendKind where
 | Serial : backend.BackendKind
 
-/-- [curve25519_dalek::backend::VartimePrecomputedStraus::64bit-tables]
+/-- [curve25519_dalek::backend::VartimePrecomputedStraus::32bit-notables]
     Source: 'curve25519-dalek/src/backend.rs', lines 106:0-114:1 -/
 @[discriminant isize]
-inductive backend.VartimePrecomputedStraus.«64bit-tables» where
+inductive backend.VartimePrecomputedStraus.«32bit-notables» where
 | Scalar :
-  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-tables»
+  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«32bit-notables»
     →
-  backend.VartimePrecomputedStraus.«64bit-tables»
-
-/-- [curve25519_dalek::backend::VartimePrecomputedStraus::64bit-notables]
-    Source: 'curve25519-dalek/src/backend.rs', lines 106:0-114:1 -/
-@[discriminant isize]
-inductive backend.VartimePrecomputedStraus.«64bit-notables» where
-| Scalar :
-  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-notables»
-    →
-  backend.VartimePrecomputedStraus.«64bit-notables»
+  backend.VartimePrecomputedStraus.«32bit-notables»
 
 /-- [curve25519_dalek::backend::VartimePrecomputedStraus::32bit-tables]
     Source: 'curve25519-dalek/src/backend.rs', lines 106:0-114:1 -/
@@ -593,14 +584,23 @@ inductive backend.VartimePrecomputedStraus.«32bit-tables» where
     →
   backend.VartimePrecomputedStraus.«32bit-tables»
 
-/-- [curve25519_dalek::backend::VartimePrecomputedStraus::32bit-notables]
+/-- [curve25519_dalek::backend::VartimePrecomputedStraus::64bit-notables]
     Source: 'curve25519-dalek/src/backend.rs', lines 106:0-114:1 -/
 @[discriminant isize]
-inductive backend.VartimePrecomputedStraus.«32bit-notables» where
+inductive backend.VartimePrecomputedStraus.«64bit-notables» where
 | Scalar :
-  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«32bit-notables»
+  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-notables»
     →
-  backend.VartimePrecomputedStraus.«32bit-notables»
+  backend.VartimePrecomputedStraus.«64bit-notables»
+
+/-- [curve25519_dalek::backend::VartimePrecomputedStraus::64bit-tables]
+    Source: 'curve25519-dalek/src/backend.rs', lines 106:0-114:1 -/
+@[discriminant isize]
+inductive backend.VartimePrecomputedStraus.«64bit-tables» where
+| Scalar :
+  backend.serial.scalar_mul.precomputed_straus.VartimePrecomputedStraus.«64bit-tables»
+    →
+  backend.VartimePrecomputedStraus.«64bit-tables»
 
 /-- [curve25519_dalek::edwards::CompressedEdwardsY]
     Source: 'curve25519-dalek/src/edwards.rs', lines 175:0-175:44
@@ -620,19 +620,12 @@ def montgomery.MontgomeryPoint := Array Std.U8 32#usize
 @[reducible]
 def ristretto.CompressedRistretto := Array Std.U8 32#usize
 
-/-- [curve25519_dalek::ristretto::RistrettoPoint::64bit-tables]
+/-- [curve25519_dalek::ristretto::RistrettoPoint::32bit-notables]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 496:0-496:51
     Visibility: public -/
 @[reducible]
-def ristretto.RistrettoPoint.«64bit-tables» :=
-  edwards.EdwardsPoint.«64bit-tables»
-
-/-- [curve25519_dalek::ristretto::RistrettoPoint::64bit-notables]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 496:0-496:51
-    Visibility: public -/
-@[reducible]
-def ristretto.RistrettoPoint.«64bit-notables» :=
-  edwards.EdwardsPoint.«64bit-notables»
+def ristretto.RistrettoPoint.«32bit-notables» :=
+  edwards.EdwardsPoint.«32bit-notables»
 
 /-- [curve25519_dalek::ristretto::RistrettoPoint::32bit-tables]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 496:0-496:51
@@ -641,19 +634,19 @@ def ristretto.RistrettoPoint.«64bit-notables» :=
 def ristretto.RistrettoPoint.«32bit-tables» :=
   edwards.EdwardsPoint.«32bit-tables»
 
-/-- [curve25519_dalek::ristretto::RistrettoPoint::32bit-notables]
+/-- [curve25519_dalek::ristretto::RistrettoPoint::64bit-notables]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 496:0-496:51
     Visibility: public -/
 @[reducible]
-def ristretto.RistrettoPoint.«32bit-notables» :=
-  edwards.EdwardsPoint.«32bit-notables»
+def ristretto.RistrettoPoint.«64bit-notables» :=
+  edwards.EdwardsPoint.«64bit-notables»
 
-/-- [curve25519_dalek::ristretto::RistrettoBasepointTable::64bit-tables]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1107:0-1107:69
+/-- [curve25519_dalek::ristretto::RistrettoPoint::64bit-tables]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 496:0-496:51
     Visibility: public -/
 @[reducible]
-def ristretto.RistrettoBasepointTable.«64bit-tables» :=
-  edwards.EdwardsBasepointTable.«64bit-tables»
+def ristretto.RistrettoPoint.«64bit-tables» :=
+  edwards.EdwardsPoint.«64bit-tables»
 
 /-- [curve25519_dalek::ristretto::RistrettoBasepointTable::32bit-tables]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1107:0-1107:69
@@ -662,26 +655,12 @@ def ristretto.RistrettoBasepointTable.«64bit-tables» :=
 def ristretto.RistrettoBasepointTable.«32bit-tables» :=
   edwards.EdwardsBasepointTable.«32bit-tables»
 
-/-- [curve25519_dalek::edwards::affine::AffinePoint::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
+/-- [curve25519_dalek::ristretto::RistrettoBasepointTable::64bit-tables]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1107:0-1107:69
     Visibility: public -/
-structure edwards.affine.AffinePoint.«64bit-tables» where
-  x : backend.serial.u64.field.FieldElement51
-  y : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::edwards::affine::AffinePoint::64bit-notables]
-    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
-    Visibility: public -/
-structure edwards.affine.AffinePoint.«64bit-notables» where
-  x : backend.serial.u64.field.FieldElement51
-  y : backend.serial.u64.field.FieldElement51
-
-/-- [curve25519_dalek::edwards::affine::AffinePoint::32bit-tables]
-    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
-    Visibility: public -/
-structure edwards.affine.AffinePoint.«32bit-tables» where
-  x : backend.serial.u32.field.FieldElement2625
-  y : backend.serial.u32.field.FieldElement2625
+@[reducible]
+def ristretto.RistrettoBasepointTable.«64bit-tables» :=
+  edwards.EdwardsBasepointTable.«64bit-tables»
 
 /-- [curve25519_dalek::edwards::affine::AffinePoint::32bit-notables]
     Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
@@ -690,16 +669,31 @@ structure edwards.affine.AffinePoint.«32bit-notables» where
   x : backend.serial.u32.field.FieldElement2625
   y : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 260:20-260:75 -/
-@[reducible]
-def edwards.CompressedEdwardsY.decompress_nist_full.closure.«64bit-tables» :=
-Unit
+/-- [curve25519_dalek::edwards::affine::AffinePoint::32bit-tables]
+    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
+    Visibility: public -/
+structure edwards.affine.AffinePoint.«32bit-tables» where
+  x : backend.serial.u32.field.FieldElement2625
+  y : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::64bit-notables]
+/-- [curve25519_dalek::edwards::affine::AffinePoint::64bit-notables]
+    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
+    Visibility: public -/
+structure edwards.affine.AffinePoint.«64bit-notables» where
+  x : backend.serial.u64.field.FieldElement51
+  y : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::edwards::affine::AffinePoint::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards/affine.rs', lines 12:0-15:1
+    Visibility: public -/
+structure edwards.affine.AffinePoint.«64bit-tables» where
+  x : backend.serial.u64.field.FieldElement51
+  y : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::32bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 260:20-260:75 -/
 @[reducible]
-def edwards.CompressedEdwardsY.decompress_nist_full.closure.«64bit-notables»
+def edwards.CompressedEdwardsY.decompress_nist_full.closure.«32bit-notables»
   :=
 Unit
 
@@ -709,54 +703,18 @@ Unit
 def edwards.CompressedEdwardsY.decompress_nist_full.closure.«32bit-tables» :=
 Unit
 
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::32bit-notables]
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::64bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 260:20-260:75 -/
 @[reducible]
-def edwards.CompressedEdwardsY.decompress_nist_full.closure.«32bit-notables»
+def edwards.CompressedEdwardsY.decompress_nist_full.closure.«64bit-notables»
   :=
 Unit
 
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-tables}::compress_batch::{closure#1}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
-def edwards.«EdwardsPoint64bit-tables».compress_batch.closure_1 (N :
-  Std.Usize) :=
-  Array edwards.EdwardsPoint.«64bit-tables» N × Array
-  backend.serial.u64.field.FieldElement51 N
-
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-tables}::compress_batch::{closure}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::CompressedEdwardsY}::decompress_nist_full::{closure}::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 260:20-260:75 -/
 @[reducible]
-def edwards.«EdwardsPoint64bit-tables».compress_batch.closure (N : Std.Usize)
-  :=
-  Array edwards.EdwardsPoint.«64bit-tables» N
-
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-notables}::compress_batch::{closure#1}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
-def edwards.«EdwardsPoint64bit-notables».compress_batch.closure_1 (N :
-  Std.Usize) :=
-  Array edwards.EdwardsPoint.«64bit-notables» N × Array
-  backend.serial.u64.field.FieldElement51 N
-
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-notables}::compress_batch::{closure}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
-@[reducible]
-def edwards.«EdwardsPoint64bit-notables».compress_batch.closure (N :
-  Std.Usize) :=
-  Array edwards.EdwardsPoint.«64bit-notables» N
-
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::32bit-tables}::compress_batch::{closure#1}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
-def edwards.«EdwardsPoint32bit-tables».compress_batch.closure_1 (N :
-  Std.Usize) :=
-  Array edwards.EdwardsPoint.«32bit-tables» N × Array
-  backend.serial.u32.field.FieldElement2625 N
-
-/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::32bit-tables}::compress_batch::{closure}]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
-@[reducible]
-def edwards.«EdwardsPoint32bit-tables».compress_batch.closure (N : Std.Usize)
-  :=
-  Array edwards.EdwardsPoint.«32bit-tables» N
+def edwards.CompressedEdwardsY.decompress_nist_full.closure.«64bit-tables» :=
+Unit
 
 /-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::32bit-notables}::compress_batch::{closure#1}]
     Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
@@ -772,19 +730,54 @@ def edwards.«EdwardsPoint32bit-notables».compress_batch.closure (N :
   Std.Usize) :=
   Array edwards.EdwardsPoint.«32bit-notables» N
 
-/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 1074:0-1074:82
-    Visibility: public -/
-@[reducible]
-def edwards.VartimeEdwardsPrecomputation.«64bit-tables» :=
-  backend.VartimePrecomputedStraus.«64bit-tables»
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::32bit-tables}::compress_batch::{closure#1}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
+def edwards.«EdwardsPoint32bit-tables».compress_batch.closure_1 (N :
+  Std.Usize) :=
+  Array edwards.EdwardsPoint.«32bit-tables» N × Array
+  backend.serial.u32.field.FieldElement2625 N
 
-/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::64bit-notables]
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::32bit-tables}::compress_batch::{closure}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
+@[reducible]
+def edwards.«EdwardsPoint32bit-tables».compress_batch.closure (N : Std.Usize)
+  :=
+  Array edwards.EdwardsPoint.«32bit-tables» N
+
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-notables}::compress_batch::{closure#1}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
+def edwards.«EdwardsPoint64bit-notables».compress_batch.closure_1 (N :
+  Std.Usize) :=
+  Array edwards.EdwardsPoint.«64bit-notables» N × Array
+  backend.serial.u64.field.FieldElement51 N
+
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-notables}::compress_batch::{closure}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
+@[reducible]
+def edwards.«EdwardsPoint64bit-notables».compress_batch.closure (N :
+  Std.Usize) :=
+  Array edwards.EdwardsPoint.«64bit-notables» N
+
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-tables}::compress_batch::{closure#1}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 672:29-676:9 -/
+def edwards.«EdwardsPoint64bit-tables».compress_batch.closure_1 (N :
+  Std.Usize) :=
+  Array edwards.EdwardsPoint.«64bit-tables» N × Array
+  backend.serial.u64.field.FieldElement51 N
+
+/-- [curve25519_dalek::edwards::{curve25519_dalek::edwards::EdwardsPoint::64bit-tables}::compress_batch::{closure}]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 669:50-669:65 -/
+@[reducible]
+def edwards.«EdwardsPoint64bit-tables».compress_batch.closure (N : Std.Usize)
+  :=
+  Array edwards.EdwardsPoint.«64bit-tables» N
+
+/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::32bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1074:0-1074:82
     Visibility: public -/
 @[reducible]
-def edwards.VartimeEdwardsPrecomputation.«64bit-notables» :=
-  backend.VartimePrecomputedStraus.«64bit-notables»
+def edwards.VartimeEdwardsPrecomputation.«32bit-notables» :=
+  backend.VartimePrecomputedStraus.«32bit-notables»
 
 /-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1074:0-1074:82
@@ -793,12 +786,19 @@ def edwards.VartimeEdwardsPrecomputation.«64bit-notables» :=
 def edwards.VartimeEdwardsPrecomputation.«32bit-tables» :=
   backend.VartimePrecomputedStraus.«32bit-tables»
 
-/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::32bit-notables]
+/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::64bit-notables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1074:0-1074:82
     Visibility: public -/
 @[reducible]
-def edwards.VartimeEdwardsPrecomputation.«32bit-notables» :=
-  backend.VartimePrecomputedStraus.«32bit-notables»
+def edwards.VartimeEdwardsPrecomputation.«64bit-notables» :=
+  backend.VartimePrecomputedStraus.«64bit-notables»
+
+/-- [curve25519_dalek::edwards::VartimeEdwardsPrecomputation::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 1074:0-1074:82
+    Visibility: public -/
+@[reducible]
+def edwards.VartimeEdwardsPrecomputation.«64bit-tables» :=
+  backend.VartimePrecomputedStraus.«64bit-tables»
 
 /-- Trait declaration: [curve25519_dalek::traits::BasepointTable]
     Source: 'curve25519-dalek/src/traits.rs', lines 51:0-75:1
@@ -814,14 +814,6 @@ structure traits.BasepointTable (Self : Type _) (Self_Point : Type _) where
 @[reducible]
 def window.LookupTableRadix32 (T : Type _) := Array T 16#usize
 
-/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix32::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1330:8-1336:9
-    Visibility: public -/
-@[reducible]
-def edwards.EdwardsBasepointTableRadix32.«64bit-tables» :=
-  Array (window.LookupTableRadix32
-  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
-
 /-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix32::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1330:8-1336:9
     Visibility: public -/
@@ -830,19 +822,19 @@ def edwards.EdwardsBasepointTableRadix32.«32bit-tables» :=
   Array (window.LookupTableRadix32
   backend.serial.curve_models.AffineNielsPoint.«32bit-tables») 32#usize
 
+/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix32::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1330:8-1336:9
+    Visibility: public -/
+@[reducible]
+def edwards.EdwardsBasepointTableRadix32.«64bit-tables» :=
+  Array (window.LookupTableRadix32
+  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
+
 /-- [curve25519_dalek::window::LookupTableRadix64]
     Source: 'curve25519-dalek/src/window.rs', lines 47:8-47:51; this code is generated from a macro invocation at: 'curve25519-dalek/src/window.rs', lines 152:8-158:9
     Visibility: public -/
 @[reducible]
 def window.LookupTableRadix64 (T : Type _) := Array T 32#usize
-
-/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix64::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1337:8-1343:9
-    Visibility: public -/
-@[reducible]
-def edwards.EdwardsBasepointTableRadix64.«64bit-tables» :=
-  Array (window.LookupTableRadix64
-  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
 
 /-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix64::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1337:8-1343:9
@@ -852,19 +844,19 @@ def edwards.EdwardsBasepointTableRadix64.«32bit-tables» :=
   Array (window.LookupTableRadix64
   backend.serial.curve_models.AffineNielsPoint.«32bit-tables») 32#usize
 
+/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix64::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1337:8-1343:9
+    Visibility: public -/
+@[reducible]
+def edwards.EdwardsBasepointTableRadix64.«64bit-tables» :=
+  Array (window.LookupTableRadix64
+  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
+
 /-- [curve25519_dalek::window::LookupTableRadix128]
     Source: 'curve25519-dalek/src/window.rs', lines 47:8-47:51; this code is generated from a macro invocation at: 'curve25519-dalek/src/window.rs', lines 160:8-166:9
     Visibility: public -/
 @[reducible]
 def window.LookupTableRadix128 (T : Type _) := Array T 64#usize
-
-/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix128::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1344:8-1350:9
-    Visibility: public -/
-@[reducible]
-def edwards.EdwardsBasepointTableRadix128.«64bit-tables» :=
-  Array (window.LookupTableRadix128
-  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
 
 /-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix128::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1344:8-1350:9
@@ -874,19 +866,19 @@ def edwards.EdwardsBasepointTableRadix128.«32bit-tables» :=
   Array (window.LookupTableRadix128
   backend.serial.curve_models.AffineNielsPoint.«32bit-tables») 32#usize
 
+/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix128::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1344:8-1350:9
+    Visibility: public -/
+@[reducible]
+def edwards.EdwardsBasepointTableRadix128.«64bit-tables» :=
+  Array (window.LookupTableRadix128
+  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
+
 /-- [curve25519_dalek::window::LookupTableRadix256]
     Source: 'curve25519-dalek/src/window.rs', lines 47:8-47:51; this code is generated from a macro invocation at: 'curve25519-dalek/src/window.rs', lines 168:8-174:9
     Visibility: public -/
 @[reducible]
 def window.LookupTableRadix256 (T : Type _) := Array T 128#usize
-
-/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix256::64bit-tables]
-    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1351:8-1357:9
-    Visibility: public -/
-@[reducible]
-def edwards.EdwardsBasepointTableRadix256.«64bit-tables» :=
-  Array (window.LookupTableRadix256
-  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
 
 /-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix256::32bit-tables]
     Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1351:8-1357:9
@@ -896,23 +888,13 @@ def edwards.EdwardsBasepointTableRadix256.«32bit-tables» :=
   Array (window.LookupTableRadix256
   backend.serial.curve_models.AffineNielsPoint.«32bit-tables») 32#usize
 
-/-- [curve25519_dalek::montgomery::ProjectivePoint::32bit-notables]
-    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
-structure montgomery.ProjectivePoint.«32bit-notables» where
-  U : backend.serial.u32.field.FieldElement2625
-  W : backend.serial.u32.field.FieldElement2625
-
-/-- [curve25519_dalek::montgomery::ProjectivePoint::32bit-tables]
-    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
-structure montgomery.ProjectivePoint.«32bit-tables» where
-  U : backend.serial.u32.field.FieldElement2625
-  W : backend.serial.u32.field.FieldElement2625
-
-/-- [curve25519_dalek::montgomery::ProjectivePoint::64bit-notables]
-    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
-structure montgomery.ProjectivePoint.«64bit-notables» where
-  U : backend.serial.u64.field.FieldElement51
-  W : backend.serial.u64.field.FieldElement51
+/-- [curve25519_dalek::edwards::EdwardsBasepointTableRadix256::64bit-tables]
+    Source: 'curve25519-dalek/src/edwards.rs', lines 1200:8-1200:68; this code is generated from a macro invocation at: 'curve25519-dalek/src/edwards.rs', lines 1351:8-1357:9
+    Visibility: public -/
+@[reducible]
+def edwards.EdwardsBasepointTableRadix256.«64bit-tables» :=
+  Array (window.LookupTableRadix256
+  backend.serial.curve_models.AffineNielsPoint.«64bit-tables») 32#usize
 
 /-- [curve25519_dalek::montgomery::ProjectivePoint::64bit-tables]
     Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
@@ -920,38 +902,23 @@ structure montgomery.ProjectivePoint.«64bit-tables» where
   U : backend.serial.u64.field.FieldElement51
   W : backend.serial.u64.field.FieldElement51
 
-/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::64bit-tables}::double_and_compress_batch::BatchCompressState]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
-structure ristretto.«RistrettoPoint64bit-tables».double_and_compress_batch.BatchCompressState
-  where
-  e : backend.serial.u64.field.FieldElement51
-  f : backend.serial.u64.field.FieldElement51
-  g : backend.serial.u64.field.FieldElement51
-  h : backend.serial.u64.field.FieldElement51
-  eg : backend.serial.u64.field.FieldElement51
-  fh : backend.serial.u64.field.FieldElement51
+/-- [curve25519_dalek::montgomery::ProjectivePoint::64bit-notables]
+    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
+structure montgomery.ProjectivePoint.«64bit-notables» where
+  U : backend.serial.u64.field.FieldElement51
+  W : backend.serial.u64.field.FieldElement51
 
-/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::64bit-notables}::double_and_compress_batch::BatchCompressState]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
-structure ristretto.«RistrettoPoint64bit-notables».double_and_compress_batch.BatchCompressState
-  where
-  e : backend.serial.u64.field.FieldElement51
-  f : backend.serial.u64.field.FieldElement51
-  g : backend.serial.u64.field.FieldElement51
-  h : backend.serial.u64.field.FieldElement51
-  eg : backend.serial.u64.field.FieldElement51
-  fh : backend.serial.u64.field.FieldElement51
+/-- [curve25519_dalek::montgomery::ProjectivePoint::32bit-tables]
+    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
+structure montgomery.ProjectivePoint.«32bit-tables» where
+  U : backend.serial.u32.field.FieldElement2625
+  W : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::32bit-tables}::double_and_compress_batch::BatchCompressState]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
-structure ristretto.«RistrettoPoint32bit-tables».double_and_compress_batch.BatchCompressState
-  where
-  e : backend.serial.u32.field.FieldElement2625
-  f : backend.serial.u32.field.FieldElement2625
-  g : backend.serial.u32.field.FieldElement2625
-  h : backend.serial.u32.field.FieldElement2625
-  eg : backend.serial.u32.field.FieldElement2625
-  fh : backend.serial.u32.field.FieldElement2625
+/-- [curve25519_dalek::montgomery::ProjectivePoint::32bit-notables]
+    Source: 'curve25519-dalek/src/montgomery.rs', lines 369:0-372:1 -/
+structure montgomery.ProjectivePoint.«32bit-notables» where
+  U : backend.serial.u32.field.FieldElement2625
+  W : backend.serial.u32.field.FieldElement2625
 
 /-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::32bit-notables}::double_and_compress_batch::BatchCompressState]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
@@ -964,18 +931,43 @@ structure ristretto.«RistrettoPoint32bit-notables».double_and_compress_batch.B
   eg : backend.serial.u32.field.FieldElement2625
   fh : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-tables> for curve25519_dalek::ristretto::RistrettoPoint::64bit-tables}::optional_multiscalar_mul::{closure}]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1007:43-1007:50 -/
-@[reducible]
-def ristretto.«VartimeMultiscalarMulRistrettoPoint64bit-tablesRistrettoPoint64bit-tables».optional_multiscalar_mul.closure
-  (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
-  (Clause2_IntoIter : Type _) :=
-Unit
+/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::32bit-tables}::double_and_compress_batch::BatchCompressState]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
+structure ristretto.«RistrettoPoint32bit-tables».double_and_compress_batch.BatchCompressState
+  where
+  e : backend.serial.u32.field.FieldElement2625
+  f : backend.serial.u32.field.FieldElement2625
+  g : backend.serial.u32.field.FieldElement2625
+  h : backend.serial.u32.field.FieldElement2625
+  eg : backend.serial.u32.field.FieldElement2625
+  fh : backend.serial.u32.field.FieldElement2625
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-notables> for curve25519_dalek::ristretto::RistrettoPoint::64bit-notables}::optional_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::64bit-notables}::double_and_compress_batch::BatchCompressState]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
+structure ristretto.«RistrettoPoint64bit-notables».double_and_compress_batch.BatchCompressState
+  where
+  e : backend.serial.u64.field.FieldElement51
+  f : backend.serial.u64.field.FieldElement51
+  g : backend.serial.u64.field.FieldElement51
+  h : backend.serial.u64.field.FieldElement51
+  eg : backend.serial.u64.field.FieldElement51
+  fh : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::ristretto::{curve25519_dalek::ristretto::RistrettoPoint::64bit-tables}::double_and_compress_batch::BatchCompressState]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 569:8-576:9 -/
+structure ristretto.«RistrettoPoint64bit-tables».double_and_compress_batch.BatchCompressState
+  where
+  e : backend.serial.u64.field.FieldElement51
+  f : backend.serial.u64.field.FieldElement51
+  g : backend.serial.u64.field.FieldElement51
+  h : backend.serial.u64.field.FieldElement51
+  eg : backend.serial.u64.field.FieldElement51
+  fh : backend.serial.u64.field.FieldElement51
+
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::32bit-notables> for curve25519_dalek::ristretto::RistrettoPoint::32bit-notables}::optional_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1007:43-1007:50 -/
 @[reducible]
-def ristretto.«VartimeMultiscalarMulRistrettoPoint64bit-notablesRistrettoPoint64bit-notables».optional_multiscalar_mul.closure
+def ristretto.«VartimeMultiscalarMulRistrettoPoint32bit-notablesRistrettoPoint32bit-notables».optional_multiscalar_mul.closure
   (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
   (Clause2_IntoIter : Type _) :=
 Unit
@@ -988,34 +980,21 @@ def ristretto.«VartimeMultiscalarMulRistrettoPoint32bit-tablesRistrettoPoint32b
   (Clause2_IntoIter : Type _) :=
 Unit
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::32bit-notables> for curve25519_dalek::ristretto::RistrettoPoint::32bit-notables}::optional_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-notables> for curve25519_dalek::ristretto::RistrettoPoint::64bit-notables}::optional_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1007:43-1007:50 -/
 @[reducible]
-def ristretto.«VartimeMultiscalarMulRistrettoPoint32bit-notablesRistrettoPoint32bit-notables».optional_multiscalar_mul.closure
+def ristretto.«VartimeMultiscalarMulRistrettoPoint64bit-notablesRistrettoPoint64bit-notables».optional_multiscalar_mul.closure
   (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
   (Clause2_IntoIter : Type _) :=
 Unit
 
-/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-tables]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
-    Visibility: public -/
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimeMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-tables> for curve25519_dalek::ristretto::RistrettoPoint::64bit-tables}::optional_multiscalar_mul::{closure}]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1007:43-1007:50 -/
 @[reducible]
-def ristretto.VartimeRistrettoPrecomputation.«64bit-tables» :=
-  backend.VartimePrecomputedStraus.«64bit-tables»
-
-/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-notables]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
-    Visibility: public -/
-@[reducible]
-def ristretto.VartimeRistrettoPrecomputation.«64bit-notables» :=
-  backend.VartimePrecomputedStraus.«64bit-notables»
-
-/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::32bit-tables]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
-    Visibility: public -/
-@[reducible]
-def ristretto.VartimeRistrettoPrecomputation.«32bit-tables» :=
-  backend.VartimePrecomputedStraus.«32bit-tables»
+def ristretto.«VartimeMultiscalarMulRistrettoPoint64bit-tablesRistrettoPoint64bit-tables».optional_multiscalar_mul.closure
+  (I : Type _) (J : Type _) (Clause0_Item : Type _) (Clause0_IntoIter : Type _)
+  (Clause2_IntoIter : Type _) :=
+Unit
 
 /-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::32bit-notables]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
@@ -1024,19 +1003,31 @@ def ristretto.VartimeRistrettoPrecomputation.«32bit-tables» :=
 def ristretto.VartimeRistrettoPrecomputation.«32bit-notables» :=
   backend.VartimePrecomputedStraus.«32bit-notables»
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-tables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-tables}::optional_mixed_multiscalar_mul::{closure}]
-    Source: 'curve25519-dalek/src/ristretto.rs', lines 1065:43-1065:50 -/
+/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::32bit-tables]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
+    Visibility: public -/
 @[reducible]
-def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation64bit-tablesRistrettoPoint64bit-tables».optional_mixed_multiscalar_mul.closure
-  (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
-  (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
-  Type _) (Clause4_IntoIter : Type _) :=
-Unit
+def ristretto.VartimeRistrettoPrecomputation.«32bit-tables» :=
+  backend.VartimePrecomputedStraus.«32bit-tables»
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-notables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-notables}::optional_mixed_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-notables]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
+    Visibility: public -/
+@[reducible]
+def ristretto.VartimeRistrettoPrecomputation.«64bit-notables» :=
+  backend.VartimePrecomputedStraus.«64bit-notables»
+
+/-- [curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-tables]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1022:0-1022:84
+    Visibility: public -/
+@[reducible]
+def ristretto.VartimeRistrettoPrecomputation.«64bit-tables» :=
+  backend.VartimePrecomputedStraus.«64bit-tables»
+
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::32bit-notables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::32bit-notables}::optional_mixed_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1065:43-1065:50 -/
 @[reducible]
-def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation64bit-notablesRistrettoPoint64bit-notables».optional_mixed_multiscalar_mul.closure
+def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation32bit-notablesRistrettoPoint32bit-notables».optional_mixed_multiscalar_mul.closure
   (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
   (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
   Type _) (Clause4_IntoIter : Type _) :=
@@ -1051,10 +1042,19 @@ def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation32
   Type _) (Clause4_IntoIter : Type _) :=
 Unit
 
-/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::32bit-notables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::32bit-notables}::optional_mixed_multiscalar_mul::{closure}]
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-notables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-notables}::optional_mixed_multiscalar_mul::{closure}]
     Source: 'curve25519-dalek/src/ristretto.rs', lines 1065:43-1065:50 -/
 @[reducible]
-def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation32bit-notablesRistrettoPoint32bit-notables».optional_mixed_multiscalar_mul.closure
+def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation64bit-notablesRistrettoPoint64bit-notables».optional_mixed_multiscalar_mul.closure
+  (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
+  (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
+  Type _) (Clause4_IntoIter : Type _) :=
+Unit
+
+/-- [curve25519_dalek::ristretto::{impl curve25519_dalek::traits::VartimePrecomputedMultiscalarMul<curve25519_dalek::ristretto::RistrettoPoint::64bit-tables> for curve25519_dalek::ristretto::VartimeRistrettoPrecomputation::64bit-tables}::optional_mixed_multiscalar_mul::{closure}]
+    Source: 'curve25519-dalek/src/ristretto.rs', lines 1065:43-1065:50 -/
+@[reducible]
+def ristretto.«VartimePrecomputedMultiscalarMulVartimeRistrettoPrecomputation64bit-tablesRistrettoPoint64bit-tables».optional_mixed_multiscalar_mul.closure
   (I : Type _) (J : Type _) (K : Type _) (Clause0_Item : Type _)
   (Clause0_IntoIter : Type _) (Clause2_Item : Type _) (Clause2_IntoIter :
   Type _) (Clause4_IntoIter : Type _) :=
