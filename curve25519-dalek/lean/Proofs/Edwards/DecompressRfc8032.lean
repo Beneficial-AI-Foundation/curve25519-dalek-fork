@@ -94,7 +94,7 @@ theorem decompress_nist_full_spec (self : CompressedEdwardsY) :
     exact ⟨rfl, fun q hq => by cases hq⟩
   · obtain ⟨hon, hb⟩ := hq ep rfl
     simp only [core.option.Option.filter]
-    unfold «CoreOpsFunctionFnOnceTupleShared0EdwardsPoint64bit-tablesBool».call_once
+    unfold «CoreOpsFunctionFnOnceTupleShared1EdwardsPoint64bit-tablesBool».call_once
     step with EdwardsPoint.«64bit-tables».is_identity_spec ep hb hon as ⟨i, hi⟩
     rw [← hmap, Option.map_some, Option.filter_some]
     by_cases hi' : i = true
@@ -188,7 +188,7 @@ theorem decompress_nist_full_spec (self : CompressedEdwardsY) :
     exact ⟨rfl, fun q hq => by cases hq⟩
   · obtain ⟨hon, hb⟩ := hq ep rfl
     simp only [core.option.Option.filter]
-    unfold «CoreOpsFunctionFnOnceTupleShared0EdwardsPoint32bit-tablesBool».call_once
+    unfold «CoreOpsFunctionFnOnceTupleShared1EdwardsPoint32bit-tablesBool».call_once
     step with EdwardsPoint.«32bit-tables».is_identity_spec ep hb hon as ⟨i, hi⟩
     rw [← hmap, Option.map_some, Option.filter_some]
     by_cases hi' : i = true
@@ -282,7 +282,7 @@ theorem decompress_nist_full_spec (self : CompressedEdwardsY) :
     exact ⟨rfl, fun q hq => by cases hq⟩
   · obtain ⟨hon, hb⟩ := hq ep rfl
     simp only [core.option.Option.filter]
-    unfold «CoreOpsFunctionFnOnceTupleShared0EdwardsPoint64bit-notablesBool».call_once
+    unfold «CoreOpsFunctionFnOnceTupleShared1EdwardsPoint64bit-notablesBool».call_once
     step with EdwardsPoint.«64bit-notables».is_identity_spec ep hb hon as ⟨i, hi⟩
     rw [← hmap, Option.map_some, Option.filter_some]
     by_cases hi' : i = true
@@ -376,7 +376,7 @@ theorem decompress_nist_full_spec (self : CompressedEdwardsY) :
     exact ⟨rfl, fun q hq => by cases hq⟩
   · obtain ⟨hon, hb⟩ := hq ep rfl
     simp only [core.option.Option.filter]
-    unfold «CoreOpsFunctionFnOnceTupleShared0EdwardsPoint32bit-notablesBool».call_once
+    unfold «CoreOpsFunctionFnOnceTupleShared1EdwardsPoint32bit-notablesBool».call_once
     step with EdwardsPoint.«32bit-notables».is_identity_spec ep hb hon as ⟨i, hi⟩
     rw [← hmap, Option.map_some, Option.filter_some]
     by_cases hi' : i = true

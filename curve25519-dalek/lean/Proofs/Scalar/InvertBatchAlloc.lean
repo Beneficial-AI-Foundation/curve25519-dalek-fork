@@ -27,7 +27,7 @@ theorem invert_batch_alloc.«64bit-tables_spec» (inputs : Slice Scalar)
   unfold invert_batch_alloc.«64bit-tables»
   step as ⟨one, hone, honeb⟩
   step as ⟨acc, hacc, haccb⟩
-  step with alloc.vec.from_elem_spec
+  step with alloc.vec.from_elem_global_spec
     backend.serial.u64.scalar.Scalar52.Insts.CoreCloneClone acc inputs.len rfl
     as ⟨scratch, hsc, hsclen⟩
   simp only [alloc.vec.Vec.deref_mut, lift]
@@ -66,7 +66,7 @@ theorem invert_batch_alloc.«32bit-tables_spec» (inputs : Slice Scalar)
   unfold invert_batch_alloc.«32bit-tables»
   step as ⟨one, hone, honeb⟩
   step as ⟨acc, hacc, haccb⟩
-  step with alloc.vec.from_elem_spec
+  step with alloc.vec.from_elem_global_spec
     backend.serial.u32.scalar.Scalar29.Insts.CoreCloneClone acc inputs.len rfl
     as ⟨scratch, hsc, hsclen⟩
   simp only [alloc.vec.Vec.deref_mut, lift]

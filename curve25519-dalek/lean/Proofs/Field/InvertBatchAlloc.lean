@@ -29,7 +29,7 @@ theorem invert_batch_alloc_spec (inputs : Slice FieldElement51)
           (r[i]!).LimbsLt 52) ⦄ := by
   unfold invert_batch_alloc
   step as ⟨one, hone, honeb⟩
-  step with alloc.vec.from_elem_spec
+  step with alloc.vec.from_elem_global_spec
     backend.serial.u64.field.FieldElement51.Insts.CoreCloneClone one inputs.len rfl
     as ⟨scratch, hsc, hsclen⟩
   simp only [alloc.vec.Vec.deref_mut, lift]
@@ -53,7 +53,7 @@ theorem invert_batch_alloc_spec (inputs : Slice FieldElement2625)
           (r[i]!).LimbsLt 26) ⦄ := by
   unfold invert_batch_alloc
   step as ⟨one, hone, honeb⟩
-  step with alloc.vec.from_elem_spec
+  step with alloc.vec.from_elem_global_spec
     backend.serial.u32.field.FieldElement2625.Insts.CoreCloneClone one inputs.len rfl
     as ⟨scratch, hsc, hsclen⟩
   simp only [alloc.vec.Vec.deref_mut, lift]
