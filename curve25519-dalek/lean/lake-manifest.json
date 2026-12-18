@@ -11,7 +11,7 @@
    "inputRev": "nightly-2026.12.16-ab0f217",
    "inherited": false,
    "configFile": "lakefile.lean"},
-  {"url": "/home/runner/work/_temp/work/lib-elliptic-curve",
+  {"url": "https://github.com/Beneficial-AI-Foundation/elliptic-curve.git",
    "type": "git",
    "subDir": null,
    "scope": "",

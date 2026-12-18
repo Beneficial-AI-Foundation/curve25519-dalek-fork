@@ -2,7 +2,7 @@ import Lake
 open Lake DSL
 
 -- Elliptic curves and their models over a field, independent of any curve.
-require EllipticCurve from git "/home/runner/work/_temp/work/lib-elliptic-curve"
+require EllipticCurve from git "https://github.com/Beneficial-AI-Foundation/elliptic-curve.git"
   @ "2cddb18399ba7c83fb6bb756a739ec924f7fcec2"
 
 -- The pinned Aeneas version (`AENEAS_VERSION.txt`). Also read by `scripts/aeneas-install.sh` to
