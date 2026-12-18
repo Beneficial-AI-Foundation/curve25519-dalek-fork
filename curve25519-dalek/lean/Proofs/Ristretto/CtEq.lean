@@ -26,7 +26,7 @@ open Curve25519Dalek.backend.serial.u64.field.FieldElement51 in
 /-- Cross products of fractions with nonzero denominators. -/
 private theorem div_mul_div_eq_iff {a b c e z₁ z₂ : ZMod p} (hz : z₁ * z₂ ≠ 0) :
     a / z₁ * (b / z₂) = c / z₁ * (e / z₂) ↔ a * b = c * e := by
-  rw [div_mul_div_comm, div_mul_div_comm, div_left_inj' hz]
+  rw [div_mul_div_comm, div_mul_div_comm, div_left_inj₀ hz]
 
 namespace RistrettoPoint.«64bit-tables».Insts.SubtleConstantTimeEq
 
