@@ -3,7 +3,7 @@ open Lake DSL
 
 -- Elliptic curves and their models over a field, independent of any curve.
 require EllipticCurve from git "https://github.com/Beneficial-AI-Foundation/elliptic-curve.git"
-  @ "2cddb18399ba7c83fb6bb756a739ec924f7fcec2"
+  @ "17946d26a5135c74a936e50dae6b68ca8ec818fa"
 
 -- The pinned Aeneas version (`AENEAS_VERSION.txt`). Also read by `scripts/aeneas-install.sh` to
 -- download the charon/aeneas binaries from the GitHub. The `rev` must be a GitHub release tag.
